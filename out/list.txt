@@ -1,6 +1,6 @@
 ! Title: piksels filterlist
 ! Expires: 14 days
-! Last modified: Mon, 14 Dec 2026 21:51:33 +0000
+! Last modified: Mon, 14 Dec 2026 21:54:19 +0000
 ! License: https://github.com/sirpiksel/piksel-filterlist/blob/main/LICENSE
 
 ! archwiki
@@ -40,6 +40,8 @@ instagram.com##div.x1yqm8si.xjx87ck.x2lwn1j > div:nth-of-type(1) > div > div:nth
 !! remove create posts
 instagram.com##div.x1yqm8si.xjx87ck.x2lwn1j > div:nth-of-type(2)
 instagram.com##div.x1yqm8si.xjx87ck.x2lwn1j > div:nth-of-type(3) > div
+!! fix sidebar
+instagram.com##.xseo6mj:style(margin-top: 72px !important)
 
 ! remove popup chat
 instagram.com##div[data-pagelet="IGDChatTabsRootContentOffMsys"]
